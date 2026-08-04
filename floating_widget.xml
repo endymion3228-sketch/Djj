@@ -1,0 +1,72 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_container"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="#CC000000"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="MK 제어"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+        <ImageView
+            android:id="@+id/close_btn"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@android:drawable/ic_menu_close_clear_cancel" />
+    </LinearLayout>
+
+    <Switch
+        android:id="@+id/sw_service_onoff"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="서비스 ON"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="5dp" />
+
+    <RadioGroup
+        android:id="@+id/rg_mode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="5dp">
+        <RadioButton
+            android:id="@+id/rb_auto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="자동"
+            android:textColor="#FFFFFF"
+            android:checked="true" />
+        <RadioButton
+            android:id="@+id/rb_semi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="반자동"
+            android:textColor="#FFFFFF" />
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="투명도"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:layout_marginTop="5dp" />
+    
+    <SeekBar
+        android:id="@+id/sb_opacity"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="80" />
+
+</LinearLayout>
